@@ -6,13 +6,12 @@ Welcome to the HDL_CUARTO_SEMESTRE wiki!
 
 ## Proyectos
 
-* MundoPC
-* Manejo de Archivos
-* Catalogo de peliculas
-* Objetos
-* Sobreescritura
-* Registros con PostreSQL y Python
-* Objetos Parte 2
+* Sistema de Estudiantes
+* Tienda de Libros
+* Entorno Prof.
+* E-commerce
+* Stark pern
+* Diseño para Programadores
 
 ## Integrantes del Equipo
 
@@ -28,3 +27,9 @@ Welcome to the HDL_CUARTO_SEMESTRE wiki!
 * Python
 * Java
 * JavaScript
+* Node
+* Docker
+* HTML
+* Css
+* Spring Boot
+
